@@ -26,7 +26,7 @@ User, not session. Users were assigned to variants, and some have multiple sessi
 Ship B if conversion is significantly higher (p < 0.05) and guardrail metrics do not get worse.
 
 ## 6. Data Quality Notes
-_To be filled in during analysis._
+All data quality checks passed: no duplicate users or sessions, no nulls, no users in both variants, labels match between tables, no sessions before assignment, and funnel and revenue logic are consistent. No cleaning was needed.
 
 ## 7. Results
 _To be filled in._
